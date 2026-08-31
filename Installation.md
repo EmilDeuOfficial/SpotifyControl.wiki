@@ -27,7 +27,7 @@ place it in your `mods/` folder.
 
 ### 3. Download SpotifyControl
 
-Download `SpotifyControl_VERSION_1.21.x.jar` from the
+Download `SpotifyControl_1.0_1.21.x_BETA.jar` from the
 [Releases page](https://github.com/EmilDeuOfficial/SpotifyControl/releases). That one jar runs on
 every Minecraft version from 1.21 to 1.21.11.
 
@@ -38,7 +38,7 @@ every Minecraft version from 1.21 to 1.21.11.
 └── mods/
     ├── fabric-api-VERSION.jar
     ├── voicechat-fabric-VERSION.jar   (optional, for broadcast mode)
-    └── SpotifyControl_1.0_1.21.x.jar
+    └── SpotifyControl_1.0_1.21.x_BETA.jar
 ```
 
 For listening parties the mod also has to be installed on the server. Broadcast mode needs Simple
