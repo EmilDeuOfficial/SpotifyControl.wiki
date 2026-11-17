@@ -27,7 +27,7 @@ place it in your `mods/` folder.
 
 ### 3. Download SpotifyControl
 
-Download `SpotifyControl_1.1_1.21.x_BETA.jar` from the
+Download `SpotifyControl_1.2_1.21.x_BETA.jar` from the
 [Releases page](https://github.com/EmilDeuOfficial/SpotifyControl/releases). That one jar runs on
 every Minecraft version from 1.21 to 1.21.11.
 
@@ -38,7 +38,7 @@ every Minecraft version from 1.21 to 1.21.11.
 └── mods/
     ├── fabric-api-VERSION.jar
     ├── voicechat-fabric-VERSION.jar   (optional, for broadcast mode)
-    └── SpotifyControl_1.1_1.21.x_BETA.jar
+    └── SpotifyControl_1.2_1.21.x_BETA.jar
 ```
 
 For listening parties the mod also has to be installed on the server. Broadcast mode needs Simple
@@ -76,7 +76,7 @@ If you change `callbackPort` in `client.json`, register the matching URI instead
 
 1. Press Ctrl + M in game.
 2. Click Settings in the sidebar.
-3. Paste the client ID into the Client ID field.
+3. Paste the client ID into the Client ID field. The Help button next to the field opens this page.
 4. Scroll to Spotify account and click Connect.
 5. A browser tab opens on accounts.spotify.com. Approve the requested scopes.
 6. The tab shows a green Connected page and the overlay switches to your library.
