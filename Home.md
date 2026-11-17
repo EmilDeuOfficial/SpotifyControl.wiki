@@ -2,6 +2,15 @@
 
 Welcome to the SpotifyControl wiki. Use the sidebar to navigate between pages.
 
+> ## Spotify Premium is needed
+>
+> **Without Spotify Premium most features do not work.** Spotify only lets Premium accounts create the app
+> the mod logs in with, and play, pause, skip, seek, volume, shuffle, repeat, starting songs and moving
+> playback between devices need Premium on the logged in account. Without it you can only browse your
+> library, search and see what is playing. A friend without Premium can use your app if you add their
+> account under User Management on the Spotify developer dashboard, and can still listen to a listening
+> party in broadcast mode. Details in the FAQ and on the Installation page.
+
 ## What is SpotifyControl?
 
 SpotifyControl is a Fabric mod that puts a Spotify client into Minecraft. A full overlay in the
