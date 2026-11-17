@@ -140,6 +140,12 @@ leave a channel open. Set to 0 to disable the timeout.
   "lyricsMaxDistance": 20,
   "lyricsSprintExtraDistance": 15,
   "lyricsTilt": true,
+  "lyricsFont": "DEFAULT",
+  "lyricsBold": true,
+  "lyricsFadeInMillis": 250,
+  "lyricsInStyle": "FADE",
+  "lyricsFadeOutMillis": 1000,
+  "lyricsOutStyle": "FADE",
   "lyricsTextSize": 75,
   "showLyricsButton": true,
   "lyricsKept": 40,
@@ -284,6 +290,9 @@ nothing.
 | `lyricsMinDistance`, `lyricsMaxDistance` | Range in front of you, in blocks, where new words appear |
 | `lyricsSprintExtraDistance` | Added to both distances while sprinting, on foot or flying |
 | `lyricsTilt` | Tilt each word slightly at random, sideways and towards you |
+| `lyricsFont` / `lyricsBold` | Font of the words: `DEFAULT`, `UNIFONT`, `GALACTIC` (enchanting table) or `ILLAGER`, and whether they are bold. The last two are ciphers, not readable text |
+| `lyricsFadeInMillis` / `lyricsFadeOutMillis` | How long a word takes to appear and to disappear, in milliseconds, 0 for instantly |
+| `lyricsInStyle` / `lyricsOutStyle` | What a word does while it appears and disappears: `FADE` only fades, `GROW` also grows or shrinks, `RISE` also drifts up |
 | `lyricsTextSize` | Text size in percent |
 | `showLyricsButton` | Show the lyrics button in the player bar |
 | `lyricsKeepMode` | When words fade out: `LINE` when their line ends, `COUNT` beyond `lyricsKept` words, `SECONDS` after `lyricsSeconds` |

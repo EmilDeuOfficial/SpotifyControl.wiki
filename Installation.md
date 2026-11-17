@@ -9,7 +9,7 @@
 | Fabric API | Latest for your Minecraft version |
 | Java | 21 or higher |
 | Simple Voice Chat | 2.5 or higher, only for broadcast mode |
-| Spotify account | Premium for playback control, any account for browsing |
+| Spotify account | Premium, needed to create the app that provides the client ID |
 
 Forge, NeoForge and Quilt are not supported.
 

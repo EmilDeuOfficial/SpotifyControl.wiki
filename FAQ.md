@@ -24,6 +24,12 @@ The local callback server binds to 127.0.0.1 on `callbackPort`. Something else i
 port. Change `callbackPort` in `client.json`, register the matching redirect URI in the dashboard,
 and try again.
 
+### I do not have Spotify Premium
+
+Then the mod cannot be used. Spotify only lets Premium accounts create an app on
+[developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), and the mod needs the client ID
+of such an app to log in. Without Premium there is no client ID, so there is nothing to connect.
+
 ### Play, pause and skip do nothing
 
 Two common causes.
