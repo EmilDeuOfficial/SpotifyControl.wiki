@@ -19,7 +19,7 @@ This means:
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.x
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and place it in your `mods/` folder
-3. Drop `SpotifyControl_1.2_1.21.x_BETA.jar` into your `mods/` folder
+3. Drop `SpotifyControl_1.2.1_1.21.x_BETA.jar` into your `mods/` folder
 4. Create an app at [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard) with
    redirect URI `http://127.0.0.1:8888/callback`
 5. Start the game, press Ctrl + M, open Settings, paste the client ID and click Connect to Spotify

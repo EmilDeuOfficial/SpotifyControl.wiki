@@ -26,9 +26,21 @@ and try again.
 
 ### I do not have Spotify Premium
 
-Then the mod cannot be used. Spotify only lets Premium accounts create an app on
-[developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), and the mod needs the client ID
-of such an app to log in. Without Premium there is no client ID, so there is nothing to connect.
+You cannot create the app the mod needs: Spotify only lets Premium accounts do that on
+[developer.spotify.com/dashboard](https://developer.spotify.com/dashboard). You can still use the app of
+someone who has Premium, see the next entry. Playback control itself needs Premium on the account that is
+logged in, so with a free account you can browse but not play.
+
+### A friend confirms the login on Spotify but does not connect
+
+The login page of Spotify says to go back to Minecraft, and then nothing happens or the mod says "Spotify
+does not let this account use the app". That is Spotify's rule for apps in development mode: any account can
+confirm the login, but only the accounts the owner of the app has registered may use it.
+
+The owner opens their app on the dashboard, goes to User Management and adds the Spotify account of the
+friend, with the name and the e-mail address of that account. After that the friend clicks Connect again.
+Spotify limits how many users an app can have. If it is not enough, or the friend has Premium, they can
+create their own app, see [Creating the Spotify app](Installation#creating-the-spotify-app).
 
 ### Play, pause and skip do nothing
 
