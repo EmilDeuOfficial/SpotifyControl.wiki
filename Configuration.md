@@ -133,7 +133,18 @@ leave a channel open. Set to 0 to disable the timeout.
   "hudShowArtist": true,
   "hudOnlyWhilePlaying": false,
   "pauseOnLeave": true,
-  "closeSpotifyOnQuit": true
+  "closeSpotifyOnQuit": true,
+  "worldLyrics": true,
+  "lyricsWordsPerPiece": 1,
+  "lyricsMinDistance": 10,
+  "lyricsMaxDistance": 20,
+  "lyricsSprintExtraDistance": 15,
+  "lyricsTilt": true,
+  "lyricsTextSize": 75,
+  "showLyricsButton": true,
+  "lyricsKept": 40,
+  "lyricsKeepMode": "LINE",
+  "lyricsSeconds": 5
 }
 ```
 
@@ -191,14 +202,17 @@ How many percent the volume key bindings move per press.
 ### autoLaunchSpotify, minimizeSpotifyWindow, preferredDeviceName
 
 When you press play and Spotify reports no device, the mod starts the desktop app itself: on Windows
-`%APPDATA%\Spotify\Spotify.exe --minimized` (or the Microsoft Store alias, or the `spotify:` URL
-handler with a PowerShell call that minimizes the window afterwards), on macOS `open -g -a Spotify`,
+`%APPDATA%\Spotify\Spotify.exe` through the Explorer, like a double click, followed by a PowerShell
+call that minimizes the window (or the Microsoft Store alias, or the `spotify:` URL handler), on macOS `open -g -a Spotify`,
 on Linux `spotify`, the Flatpak, the Snap or `xdg-open spotify:`. It then polls the device list for
-up to 30 seconds, transfers playback to the new device and runs the command you asked for. Set
+up to 60 seconds, transfers playback to the new device and runs the command you asked for. A
+freshly started app often accepts a command and then plays nothing, so the mod checks after the
+command and sends it again until the app plays. Set
 `autoLaunchSpotify` to false to get the plain "no active device" message instead.
 `minimizeSpotifyWindow` only affects the Windows launch. `preferredDeviceName` picks a specific
-device when several are available, for example a speaker; leave it empty to prefer the active one
-and otherwise any computer.
+device when several are available, for example a speaker; leave it empty to prefer a computer
+and otherwise the device that is already playing. Speakers, TVs and speaker groups are only used
+when named here.
 
 ### captureDeviceName
 
@@ -254,6 +268,30 @@ cover and size. Playlist covers arrive as WebP from Spotify's image CDN and are 
 minimum 32. Failed downloads are retried after 30 seconds, the first five failures are logged at WARN
 level, and the Album art row in the settings tab shows a running count plus the last error. Set
 `showAlbumArt` to false to skip image downloads entirely.
+
+### Lyrics
+
+With `worldLyrics` on, the synced lyrics of the playing song appear in the world as 3D text, word by
+word. The words come from [LRCLIB](https://lrclib.net), a free and open lyrics database, because the
+Spotify Web API offers none. Only the track title and the first artist are sent there, and nothing
+once `worldLyrics` is off. The text exists only on your client: the server and other players see
+nothing.
+
+| Key | Meaning |
+|---|---|
+| `worldLyrics` | Show the lyrics in the world, also switched by the lyrics button next to the queue button |
+| `lyricsWordsPerPiece` | How many words share one block |
+| `lyricsMinDistance`, `lyricsMaxDistance` | Range in front of you, in blocks, where new words appear |
+| `lyricsSprintExtraDistance` | Added to both distances while sprinting, on foot or flying |
+| `lyricsTilt` | Tilt each word slightly at random, sideways and towards you |
+| `lyricsTextSize` | Text size in percent |
+| `showLyricsButton` | Show the lyrics button in the player bar |
+| `lyricsKeepMode` | When words fade out: `LINE` when their line ends, `COUNT` beyond `lyricsKept` words, `SECONDS` after `lyricsSeconds` |
+| `lyricsKept`, `lyricsSeconds` | Word count and lifetime used by the modes above |
+
+Words never cover each other as seen from where you stand, step aside for terrain, and come closer
+and smaller in forests and caves. Songs with synced lyrics carry a small lyrics mark after their
+title in every track list. The answers are kept in `config/spotifycontrol/lyrics_index_v2.json`.
 
 ## tokens.json
 
