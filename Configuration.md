@@ -290,9 +290,9 @@ nothing.
 | `lyricsMinDistance`, `lyricsMaxDistance` | Range in front of you, in blocks, where new words appear |
 | `lyricsSprintExtraDistance` | Added to both distances while sprinting, on foot or flying |
 | `lyricsTilt` | Tilt each word slightly at random, sideways and towards you |
-| `lyricsFont` / `lyricsBold` | Font of the words and whether they are bold. `DEFAULT`, `UNIFONT`, `GALACTIC` and `ILLAGER` come with Minecraft, the last two being ciphers that cannot be read. `PACIFICO`, `LOBSTER`, `BANGERS`, `PIXEL` (Press Start 2P), `ORBITRON`, `CREEPSTER` and `MARKER` (Permanent Marker) are bundled with the mod |
+| `lyricsFont` / `lyricsBold` | Font of the words and whether they are bold. `DEFAULT`, `UNIFONT`, `GALACTIC` and `ILLAGER` come with Minecraft, the last two being ciphers that cannot be read. The rest are bundled with the mod: `PACIFICO`, `LOBSTER`, `CAVEAT`, `MARKER`, `BANGERS`, `BEBAS`, `LUCKY`, `BLACKOPS`, `CREEPSTER`, `RIGHTEOUS`, `AUDIOWIDE`, `ORBITRON`, `TYPEWRITER`, `TERMINAL` and `PIXEL` |
 | `lyricsFadeInMillis` / `lyricsFadeOutMillis` | How long a word takes to appear and to disappear, in milliseconds, 0 for instantly |
-| `lyricsInStyle` / `lyricsOutStyle` | What a word does while it appears and disappears, on top of fading: `FADE`, `GROW`, `POP`, `RISE`, `DROP`, `SLIDE`, `SPIN` or `FLIP` |
+| `lyricsInStyle` / `lyricsOutStyle` | What a word does while it appears and disappears, on top of fading: `FADE`, `GROW`, `ZOOM`, `POP`, `ELASTIC`, `RISE`, `DROP`, `BOUNCE`, `SLIDE`, `SWOOP`, `ROLL`, `SPIN`, `FLIP`, `SWING`, `SHAKE`, `WAVE` or `ZIGZAG` |
 | `lyricsTextSize` | Text size in percent |
 | `showLyricsButton` | Show the lyrics button in the player bar |
 | `lyricsKeepMode` | When words fade out: `LINE` when their line ends, `COUNT` beyond `lyricsKept` words, `SECONDS` after `lyricsSeconds` |
