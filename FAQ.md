@@ -42,6 +42,10 @@ friend, with the name and the e-mail address of that account. After that the fri
 Spotify limits how many users an app can have. If it is not enough, or the friend has Premium, they can
 create their own app, see [Creating the Spotify app](Installation#creating-the-spotify-app).
 
+### The lyrics are out of step with the song
+
+The lyrics come from LRCLIB, where one song is stored many times and the timing does not always belong to your recording. The mod only takes a copy of the song that has the length of your track, and where copies disagree it uses the timing most of them share, but some songs are still off by a few seconds. While the song plays, press Ctrl + Left if the lyrics come too late and Ctrl + Right if they come too early. Each press moves them by 250 ms, the action bar shows how far, and the mod remembers it for that song. The Sync offset setting moves every song at once.
+
 ### Play, pause and skip do nothing
 
 Two common causes.

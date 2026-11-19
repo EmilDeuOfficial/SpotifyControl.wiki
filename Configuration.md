@@ -146,6 +146,16 @@ leave a channel open. Set to 0 to disable the timeout.
   "lyricsInStyle": "FADE",
   "lyricsFadeOutMillis": 1000,
   "lyricsOutStyle": "FADE",
+  "lyricsColor": "THEME",
+  "lyricsCustom1Hue": 30,
+  "lyricsCustom1Saturation": 85,
+  "lyricsCustom1Brightness": 100,
+  "lyricsCustom2Hue": 200,
+  "lyricsCustom2Saturation": 85,
+  "lyricsCustom2Brightness": 100,
+  "lyricsSeeThrough": false,
+  "lyricsOffsetMillis": 0,
+  "lyricsTrackOffsets": {},
   "lyricsTextSize": 75,
   "showLyricsButton": true,
   "lyricsKept": 40,
@@ -292,8 +302,14 @@ nothing.
 | `lyricsTilt` | Tilt each word slightly at random, sideways and towards you |
 | `lyricsFont` / `lyricsBold` | Font of the words and whether they are bold. `DEFAULT`, `UNIFONT`, `GALACTIC` and `ILLAGER` come with Minecraft, the last two being ciphers that cannot be read. The rest are bundled with the mod: `PACIFICO`, `LOBSTER`, `CAVEAT`, `MARKER`, `BANGERS`, `BEBAS`, `LUCKY`, `BLACKOPS`, `CREEPSTER`, `RIGHTEOUS`, `AUDIOWIDE`, `ORBITRON`, `TYPEWRITER`, `TERMINAL` and `PIXEL` |
 | `lyricsFadeInMillis` / `lyricsFadeOutMillis` | How long a word takes to appear and to disappear, in milliseconds, 0 for instantly |
-| `lyricsInStyle` / `lyricsOutStyle` | What a word does while it appears and disappears, on top of fading: `FADE`, `GROW`, `ZOOM`, `POP`, `ELASTIC`, `RISE`, `DROP`, `BOUNCE`, `SLIDE`, `SWOOP`, `ROLL`, `SPIN`, `FLIP`, `SWING`, `SHAKE`, `WAVE` or `ZIGZAG` |
+| `lyricsInStyle` / `lyricsOutStyle` | What a word does while it appears and disappears, on top of fading: `FADE`, `GROW`, `ZOOM`, `POP`, `ELASTIC`, `RISE`, `DROP`, `BOUNCE`, `SLIDE`, `SWOOP`, `ROLL`, `SPIN`, `FLIP`, `SWING`, `SHAKE`, `WAVE`, `ZIGZAG`, `LETTERS` (every letter flies in and out on its own) or `SPARKS` (a burst of sparks) |
 | `lyricsTextSize` | Text size in percent |
+| `lyricsColor` | Colour of the words, apart from the theme: `THEME`, `WHITE`, `GOLD`, `ROSE`, `SKY`, `MINT`, the gradients `LAVA`, `OCEAN`, `SUNSET`, `CANDY`, `AURORA` and `RAINBOW`, or `CUSTOM` and `CUSTOM_GRADIENT`, which are made from the two colours below |
+| `lyricsCustom1Hue` / `lyricsCustom1Saturation` / `lyricsCustom1Brightness` | The first custom colour, hue in degrees, saturation and brightness in percent. Picked with the colour field in the settings |
+| `lyricsCustom2Hue` / `lyricsCustom2Saturation` / `lyricsCustom2Brightness` | The second colour, the end of `CUSTOM_GRADIENT` |
+| `lyricsSeeThrough` | Draw the words over the picture, so nothing in the world is in front of them, the way they show through blocks. They are turned towards you and keep their place in the world; on 1.21.9 and newer it is rebuilt from your view, so it can drift a little while you walk |
+| `lyricsOffsetMillis` | Moves all lyrics earlier (positive) or later (negative), in milliseconds |
+| `lyricsTrackOffsets` | Song to milliseconds, set with Ctrl + Left and Ctrl + Right while the song plays. Added to `lyricsOffsetMillis` |
 | `showLyricsButton` | Show the lyrics button in the player bar |
 | `lyricsKeepMode` | When words fade out: `LINE` when their line ends, `COUNT` beyond `lyricsKept` words, `SECONDS` after `lyricsSeconds` |
 | `lyricsKept`, `lyricsSeconds` | Word count and lifetime used by the modes above |
