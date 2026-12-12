@@ -307,7 +307,7 @@ nothing.
 | `lyricsColor` | Colour of the words, apart from the theme: `THEME`, `WHITE`, `GOLD`, `ROSE`, `SKY`, `MINT`, the gradients `LAVA`, `OCEAN`, `SUNSET`, `CANDY`, `AURORA` and `RAINBOW`, or `CUSTOM` and `CUSTOM_GRADIENT`, which are made from the two colours below |
 | `lyricsCustom1Hue` / `lyricsCustom1Saturation` / `lyricsCustom1Brightness` | The first custom colour, hue in degrees, saturation and brightness in percent. Picked with the colour field in the settings |
 | `lyricsCustom2Hue` / `lyricsCustom2Saturation` / `lyricsCustom2Brightness` | The second colour, the end of `CUSTOM_GRADIENT` |
-| `lyricsSeeThrough` | Draw the words over the picture, so nothing in the world is in front of them, the way they show through blocks. They are turned towards you and keep their place in the world; on 1.21.9 and newer it is rebuilt from your view, so it can drift a little while you walk |
+| `lyricsSeeThrough` | Draw the words over the picture, so nothing in the world is in front of them, the way they show through blocks. They are turned towards you and keep their place in the world; on 1.21.9 to 1.21.11 it is rebuilt from your view, so it can drift a little while you walk |
 | `lyricsOffsetMillis` | Moves all lyrics earlier (positive) or later (negative), in milliseconds |
 | `lyricsTrackOffsets` | Song to milliseconds, set with Ctrl + Left and Ctrl + Right while the song plays. Added to `lyricsOffsetMillis` |
 | `showLyricsButton` | Show the lyrics button in the player bar |

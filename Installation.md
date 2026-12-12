@@ -4,7 +4,7 @@
 
 | Requirement | Version |
 |---|---|
-| Minecraft | 1.21 to 1.21.11 |
+| Minecraft | 1.21 to 1.21.11 and 26.1 to 26.4 (26.x needs Java 25) |
 | Fabric Loader | 0.16 or higher |
 | Fabric API | Latest for your Minecraft version |
 | Java | 21 or higher |
@@ -17,7 +17,7 @@ Forge, NeoForge and Quilt are not supported.
 
 ### 1. Install Fabric Loader
 
-Download and run the [Fabric Installer](https://fabricmc.net/use/) for Minecraft 1.21.x. For a
+Download and run the [Fabric Installer](https://fabricmc.net/use/) for your Minecraft version, 1.21.x or 26.x. For a
 dedicated server, use the server installer option.
 
 ### 2. Download Fabric API
@@ -29,7 +29,7 @@ place it in your `mods/` folder.
 
 Download `SpotifyControl_1.2_1.21.x_BETA.jar` from the
 [Releases page](https://github.com/EmilDeuOfficial/SpotifyControl/releases). That one jar runs on
-every Minecraft version from 1.21 to 1.21.11.
+every Minecraft version from 1.21 to 1.21.11. On Minecraft 26.1 to 26.4 take `SpotifyControl_1.2_26.x_BETA.jar` instead.
 
 ### 4. Place in mods folder
 

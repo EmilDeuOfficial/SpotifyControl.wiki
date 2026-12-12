@@ -26,9 +26,9 @@ This means:
 
 ## Quick Start
 
-1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.x
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.x or 26.x
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and place it in your `mods/` folder
-3. Drop `SpotifyControl_1.2_1.21.x_BETA.jar` into your `mods/` folder
+3. Drop `SpotifyControl_1.2_1.21.x_BETA.jar` (Minecraft 1.21.x) or `SpotifyControl_1.2_26.x_BETA.jar` (26.x) into your `mods/` folder
 4. Create an app at [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard) with
    redirect URI `http://127.0.0.1:8888/callback`
 5. Start the game, press Ctrl + M, open Settings, paste the client ID and click Connect to Spotify
@@ -49,11 +49,11 @@ This means:
 
 | | |
 |---|---|
-| Minecraft | 1.21 to 1.21.11 |
+| Minecraft | 1.21 to 1.21.11 and 26.1 to 26.4 |
 | Fabric Loader | 0.16+ |
 | Fabric API | Latest for your Minecraft version |
 | Java | 21+ |
 | Simple Voice Chat | 2.5+, optional |
 
-Forge, NeoForge and Quilt are not supported. One jar covers the whole 1.21 line, it detects the
+Forge, NeoForge and Quilt are not supported. One jar covers the whole 1.21 line and another one all of 26.x. It needs Java 25 on 26.x. Each jar detects the
 Minecraft version on startup and loads the matching client implementation.

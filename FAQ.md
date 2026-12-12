@@ -158,7 +158,7 @@ stores Spotify's audio streams.
 ### Which Minecraft versions are supported?
 
 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10 and 1.21.11,
-all from `SpotifyControl_VERSION_1.21.x.jar`.
+all from `SpotifyControl_VERSION_1.21.x.jar`. 26.1 to 26.4 are covered by `SpotifyControl_VERSION_26.x.jar`, which needs Java 25.
 
 ### How can one jar cover versions with incompatible APIs?
 
