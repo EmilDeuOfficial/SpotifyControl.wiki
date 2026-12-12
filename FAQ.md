@@ -26,10 +26,16 @@ and try again.
 
 ### I do not have Spotify Premium
 
-You cannot create the app the mod needs: Spotify only lets Premium accounts do that on
-[developer.spotify.com/dashboard](https://developer.spotify.com/dashboard). You can still use the app of
-someone who has Premium, see the next entry. Playback control itself needs Premium on the account that is
-logged in, so with a free account you can browse but not play.
+Only a limited version of the mod works. You cannot create the app the full mod needs, and Spotify's Web API
+only lets Premium accounts control playback. Use local mode instead: open the Spotify desktop app, press
+Ctrl + M and click "Free account: local mode" under the Connect button. No login and no client ID.
+
+Local mode shows the current song with cover, progress and lyrics and can play, pause, skip, seek, shuffle and
+repeat, as far as your account allows it. Volume, likes, the queue, devices, search and playlists are not
+available, and listening parties work in broadcast mode only. It needs Windows.
+
+With a friend who has Premium you can also log in through their app, see the next entry, to browse your
+library; controlling playback still needs Premium on your own account.
 
 ### A friend confirms the login on Spotify but does not connect
 
@@ -158,7 +164,14 @@ stores Spotify's audio streams.
 ### Which Minecraft versions are supported?
 
 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10 and 1.21.11,
-all from `SpotifyControl_VERSION_1.21.x.jar`. 26.1 to 26.4 are covered by `SpotifyControl_VERSION_26.x.jar`, which needs Java 25.
+all from `SpotifyControl_VERSION_1.21.x.jar`.
+26.1, 26.1.1, 26.1.2, 26.2, 26.3 and 26.4 are covered by `SpotifyControl_VERSION_26.x.jar`, which needs Java 25.
+
+### May I sell the mod or a changed copy of it?
+
+No. [MIT with the Commons Clause](https://github.com/EmilDeuOfficial/SpotifyControl/blob/main/LICENSE): you may
+use, change and share the mod for free, but you may not sell it, neither as it is nor changed. Releases up to
+1.2 were published under plain MIT. Bundled fonts keep their own licenses.
 
 ### How can one jar cover versions with incompatible APIs?
 

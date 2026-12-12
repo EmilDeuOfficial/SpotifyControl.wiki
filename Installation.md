@@ -9,7 +9,7 @@
 | Fabric API | Latest for your Minecraft version |
 | Java | 21 or higher |
 | Simple Voice Chat | 2.5 or higher, only for broadcast mode |
-| Spotify account | Premium to create the app and to control playback |
+| Spotify account | Premium for the full mod. Without it only [local mode](FAQ#i-do-not-have-spotify-premium), on Windows, and then no app or client ID is needed |
 
 Forge, NeoForge and Quilt are not supported.
 
@@ -27,9 +27,9 @@ place it in your `mods/` folder.
 
 ### 3. Download SpotifyControl
 
-Download `SpotifyControl_1.2_1.21.x_BETA.jar` from the
+Download `SpotifyControl_1.3_1.21.x_BETA.jar` from the
 [Releases page](https://github.com/EmilDeuOfficial/SpotifyControl/releases). That one jar runs on
-every Minecraft version from 1.21 to 1.21.11. On Minecraft 26.1 to 26.4 take `SpotifyControl_1.2_26.x_BETA.jar` instead.
+every Minecraft version from 1.21 to 1.21.11. On Minecraft 26.1 to 26.4 take `SpotifyControl_1.3_26.x_BETA.jar` instead.
 
 ### 4. Place in mods folder
 
@@ -38,7 +38,7 @@ every Minecraft version from 1.21 to 1.21.11. On Minecraft 26.1 to 26.4 take `Sp
 └── mods/
     ├── fabric-api-VERSION.jar
     ├── voicechat-fabric-VERSION.jar   (optional, for broadcast mode)
-    └── SpotifyControl_1.2_1.21.x_BETA.jar
+    └── SpotifyControl_1.3_1.21.x_BETA.jar
 ```
 
 For listening parties the mod also has to be installed on the server. Broadcast mode needs Simple

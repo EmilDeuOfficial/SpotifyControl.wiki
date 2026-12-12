@@ -158,6 +158,7 @@ leave a channel open. Set to 0 to disable the timeout.
   "lyricsTrackOffsets": {},
   "lyricsTextSize": 75,
   "showLyricsButton": true,
+  "localMode": false,
   "lyricsKept": 40,
   "lyricsKeepMode": "LINE",
   "lyricsSeconds": 5
@@ -311,6 +312,7 @@ nothing.
 | `lyricsOffsetMillis` | Moves all lyrics earlier (positive) or later (negative), in milliseconds |
 | `lyricsTrackOffsets` | Song to milliseconds, set with Ctrl + Left and Ctrl + Right while the song plays. Added to `lyricsOffsetMillis` |
 | `showLyricsButton` | Show the lyrics button in the player bar |
+| `localMode` | Steer the Spotify app on this PC through the Windows media controls, for accounts without Premium |
 | `lyricsKeepMode` | When words fade out: `LINE` when their line ends, `COUNT` beyond `lyricsKept` words, `SECONDS` after `lyricsSeconds` |
 | `lyricsKept`, `lyricsSeconds` | Word count and lifetime used by the modes above |
 

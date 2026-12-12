@@ -2,14 +2,13 @@
 
 Welcome to the SpotifyControl wiki. Use the sidebar to navigate between pages.
 
-> ## Spotify Premium is needed
+> ## Without Spotify Premium only a limited version works
 >
-> **Without Spotify Premium most features do not work.** Spotify only lets Premium accounts create the app
-> the mod logs in with, and play, pause, skip, seek, volume, shuffle, repeat, starting songs and moving
-> playback between devices need Premium on the logged in account. Without it you can only browse your
-> library, search and see what is playing. A friend without Premium can use your app if you add their
-> account under User Management on the Spotify developer dashboard, and can still listen to a listening
-> party in broadcast mode. Details in the FAQ and on the Installation page.
+> **The full mod needs Spotify Premium.** Spotify only lets Premium accounts create the app the mod logs in
+> with, and its Web API only lets Premium accounts control playback. Without Premium, use **local mode**: the
+> mod then steers the Spotify app on your PC through the media controls of Windows. It shows the current song
+> with its cover and lyrics and can play, pause and skip, but there is no search, no playlists, no liked
+> songs and no queue. Windows only.
 
 ## What is SpotifyControl?
 
@@ -28,7 +27,7 @@ This means:
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.x or 26.x
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and place it in your `mods/` folder
-3. Drop `SpotifyControl_1.2_1.21.x_BETA.jar` (Minecraft 1.21.x) or `SpotifyControl_1.2_26.x_BETA.jar` (26.x) into your `mods/` folder
+3. Drop `SpotifyControl_1.3_1.21.x_BETA.jar` (Minecraft 1.21.x) or `SpotifyControl_1.3_26.x_BETA.jar` (26.x) into your `mods/` folder
 4. Create an app at [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard) with
    redirect URI `http://127.0.0.1:8888/callback`
 5. Start the game, press Ctrl + M, open Settings, paste the client ID and click Connect to Spotify
@@ -57,3 +56,9 @@ This means:
 
 Forge, NeoForge and Quilt are not supported. One jar covers the whole 1.21 line and another one all of 26.x. It needs Java 25 on 26.x. Each jar detects the
 Minecraft version on startup and loads the matching client implementation.
+
+## License
+
+[MIT with the Commons Clause](https://github.com/EmilDeuOfficial/SpotifyControl/blob/main/LICENSE): you may
+use, change and share the mod for free, but you may not sell it, neither as it is nor changed. Releases up to
+1.2 were published under plain MIT. Bundled fonts keep their own licenses.
